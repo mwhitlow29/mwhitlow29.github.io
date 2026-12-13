@@ -1,4 +1,8 @@
+
 # Mattea Whitlow
+
+<img width="1984" height="2976" alt="IMG_2388" src="https://github.com/user-attachments/assets/7694f152-23ce-4a40-abf3-a710cf59f3d6" />
+
 ### Data Science | Research | Analytics
 
 # About Me 
