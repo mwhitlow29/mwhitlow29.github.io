@@ -17,18 +17,18 @@ Current Master's student in Data Analytics and Computational Social Science at t
 ### Unemployment Prediction with Machine Learning 
 Utilized IPUMS CPS data to classify unemployment durations for identifying service improvements using labor market data. Compared several models and improved data balancing. 
 
-[View Project] (https://github.com/mwhitlow29/ML_Final.git)
+[View Project](https://github.com/mwhitlow29/ML_Final.git)
 
 ### Data Analytics for Local Non-Profit
 Selected for a NSF-funded research group at Smith College. Partnered with local non-profit Community Action Pioneer Valley to synthesize data and reporting related to development of services and to guide the building of a new resource center.  
 
-[View Project] (https://github.com/DSC-WAV/proj-community-action-2023.git)
+[View Project](https://github.com/DSC-WAV/proj-community-action-2023.git)
 
 ### Humanitarian Data Forecasting
 Conducted research under Professor Lisa Singh at Georgetown University, in collaboration with the United Nations High Commissioner for Refugees. Worked in a team of students conducted machine learning on Spanish-language social media data and migration data to predict forced displacement, focused specifically on Venezuelan migration to Colombia and Brazil. 
-[View Project[ (https://github.com/lisasingh/emotion-detection.git)
+[View Project](https://github.com/lisasingh/emotion-detection.git)
 
 # Contact Info
-You can reach me on [LinkedIn] (www.linkedin.com/in/mattea-whitlow-434339234)
-You can contact me via email at [mwhitlow1329@gmail.com]
+You can reach me on [LinkedIn](www.linkedin.com/in/mattea-whitlow-434339234)
+You can contact me via email at [mwhitlow1329@gmail.com]()
 
