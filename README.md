@@ -26,7 +26,7 @@ Selected for a NSF-funded research group at Smith College. Partnered with local 
 
 ### Humanitarian Data Forecasting
 Conducted research under Professor Lisa Singh at Georgetown University, in collaboration with the United Nations High Commissioner for Refugees. Worked in a team of students conducted machine learning on Spanish-language social media data and migration data to predict forced displacement, focused specifically on Venezuelan migration to Colombia and Brazil. 
-[View Project](https://github.com/lisasingh/emotion-detection.git)
+[View Project]([https://github.com/lisasingh/emotion-detection.git](https://github.com/Mattea29/emotion-detection.git))
 
 # Contact Info
 You can reach me on [LinkedIn](www.linkedin.com/in/mattea-whitlow-434339234)
